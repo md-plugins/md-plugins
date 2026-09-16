@@ -44,7 +44,7 @@
   "devDependencies": {
     "@md-plugins/shared": "workspace:*",
     "gray-matter": "^4.0.3",
-    "markdown-it": "^15.0.0"
+    "markdown-it": "^15.0.2"
   },
   "peerDependencies": {
     "gray-matter": "^4.0.3",

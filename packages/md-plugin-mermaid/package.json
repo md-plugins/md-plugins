@@ -46,7 +46,7 @@
     "@md-plugins/shared": "workspace:*"
   },
   "devDependencies": {
-    "markdown-it": "^15.0.0"
+    "markdown-it": "^15.0.2"
   },
   "peerDependencies": {
     "markdown-it": "^15.0.0"

@@ -44,8 +44,8 @@
   },
   "devDependencies": {
     "@md-plugins/shared": "workspace:*",
-    "@types/markdown-it-container": "^4.0.0",
-    "markdown-it": "^15.0.0",
+    "@types/markdown-it-container": "^4.0.1",
+    "markdown-it": "^15.0.2",
     "markdown-it-container": "^4.0.0"
   },
   "peerDependencies": {

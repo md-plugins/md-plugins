@@ -53,19 +53,19 @@
     "@md-plugins/vite-md-plugin": "workspace:*",
     "@md-plugins/vite-search-plugin": "workspace:*",
     "@md-plugins/vite-ssg-plugin": "workspace:*",
-    "@vitejs/plugin-vue": "^6.0.8",
-    "@vue/server-renderer": "^3.5.41",
+    "@vitejs/plugin-vue": "^6.0.9",
+    "@vue/server-renderer": "^3.5.42",
     "fs-extra": "^11.4.0",
-    "markdown-it": "^15.0.0",
+    "markdown-it": "^15.0.2",
     "semver": "^7.8.5",
     "typescript": "~6.0.3",
-    "vite": "^8.2.2"
+    "vite": "^8.3.0"
   },
   "devDependencies": {
-    "@quasar/app-vite": "^3.8.1",
+    "@quasar/app-vite": "^3.8.4",
     "@types/semver": "^7.8.0",
-    "quasar": "^2.27.0",
-    "vue": "^3.5.41"
+    "quasar": "^2.32.3",
+    "vue": "^3.5.42"
   },
   "peerDependencies": {
     "@quasar/app-vite": ">=3.0.0",
