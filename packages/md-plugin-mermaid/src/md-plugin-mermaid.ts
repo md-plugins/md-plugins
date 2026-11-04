@@ -27,13 +27,15 @@ function getFenceLang(token: Token): string {
  */
 function getFenceClass(token: Token): string {
   const info = token.info.trim()
-  const attrsMatch = info.match(/\{(?<attrs>[^}]*)\}/)
-  const attrs = attrsMatch?.groups?.attrs
+  // Scan once to avoid quadratic regex retries on unmatched opening braces.
+  const attrsStart = info.indexOf('{')
+  const attrsEnd = info.indexOf('}', attrsStart + 1)
 
-  if (!attrs) {
+  if (attrsStart === -1 || attrsEnd === -1) {
     return ''
   }
 
+  const attrs = info.slice(attrsStart + 1, attrsEnd)
   const classNames = Array.from(attrs.matchAll(/(?:^|\s)\.([A-Za-z0-9_-]+)/g), (match) => match[1])
 
   return classNames.join(' ')

@@ -67,3 +67,5 @@ await mermaid.run({ querySelector: '.mermaid' })
 ## Security
 
 The Q-Press `MarkdownMermaid` component initializes Mermaid with `securityLevel: 'strict'`. Keep that unless you have a specific reason to allow looser rendering.
+
+Malformed fence class metadata is ignored without preventing the diagram from rendering.

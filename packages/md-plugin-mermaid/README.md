@@ -94,6 +94,8 @@ flowchart TD
 
 ## Options
 
+Malformed fence class metadata is ignored without preventing the diagram from rendering.
+
 | Option        | Type                 | Default                  | Description                                     |
 | ------------- | -------------------- | ------------------------ | ----------------------------------------------- |
 | languages     | string[]             | `['mermaid', 'mmd']`     | Fence languages treated as Mermaid diagrams.    |
