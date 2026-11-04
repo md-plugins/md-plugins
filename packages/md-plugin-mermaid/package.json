@@ -1,6 +1,6 @@
 {
   "name": "@md-plugins/md-plugin-mermaid",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "A markdown-it plugin for rendering Mermaid diagrams.",
   "keywords": [
     "markdown-it",
@@ -46,7 +46,7 @@
     "@md-plugins/shared": "workspace:*"
   },
   "devDependencies": {
-    "markdown-it": "^15.0.2"
+    "markdown-it": "^15.0.3"
   },
   "peerDependencies": {
     "markdown-it": "^15.0.0"

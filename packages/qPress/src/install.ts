@@ -36,9 +36,9 @@ export const qPressDevDependencies = {
   '@md-plugins/search-ui': mdPluginsVersionRange,
   '@md-plugins/vite-search-plugin': mdPluginsVersionRange,
   '@md-plugins/vite-ssg-plugin': mdPluginsVersionRange,
-  '@vue/server-renderer': '^3.5.40',
-  mermaid: '^11.16.0',
-  shiki: '^4.3.1',
+  '@vue/server-renderer': '^3.5.44',
+  mermaid: '^12.3.0',
+  shiki: '^4.6.0',
 }
 
 /**

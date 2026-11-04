@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-22T19:26:50.107Z",
+  "generated_at": "2026-11-04T19:10:05.527Z",
   "type": "component",
   "meta": {
     "docsUrl": "https://md-plugins.netlify.app/quasar-app-extensions/qpress/components"
@@ -24,6 +24,17 @@
       "category": "content",
       "examples": [
         "['Tab 1', 'Tab 2']"
+      ]
+    },
+    "tab-icons": {
+      "desc": "Maps tab labels to bundled package-manager icons.",
+      "type": "Object",
+      "tsType": "Record<string, string>",
+      "required": false,
+      "default": "() => ({})",
+      "category": "content",
+      "examples": [
+        "{ pnpm: 'pnpm', npm: 'npm' }"
       ]
     }
   },

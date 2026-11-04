@@ -138,9 +138,9 @@ For example, Netlify apps usually need:
 
 ```toml
 [[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+from = "/*"
+to = "/index.html"
+status = 200
 ```
 
 ## When to Use Q-Press Instead

@@ -12,14 +12,14 @@
       <q-separator />
       <q-tab-panels v-model="currentPackage" animated class="packages-container">
         <q-tab-panel
-          v-for="(packageReleases, packageName) in packages"
+          v-for="packageName in Object.keys(packages)"
           :key="packageName"
           :name="packageName"
           class="q-pa-none"
         >
           <PackageReleases
             :latest-version="latestVersions[packageName]"
-            :releases="packageReleases"
+            :releases="packages[packageName]"
             repo-url="https://github.com/md-plugins/md-plugins"
           />
         </q-tab-panel>

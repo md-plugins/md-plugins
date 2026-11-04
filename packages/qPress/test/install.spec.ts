@@ -14,10 +14,17 @@ describe('Q-Press install dependency updates', () => {
   })
 
   it('installs current third-party dependency ranges', () => {
+    const { dependencies } = JSON.parse(
+      readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+    ) as { dependencies: Record<string, string> }
+    const { devDependencies } = JSON.parse(
+      readFileSync(new URL('../../docs/package.json', import.meta.url), 'utf8'),
+    ) as { devDependencies: Record<string, string> }
+
     expect(qPressDevDependencies).toMatchObject({
-      '@vue/server-renderer': '^3.5.40',
-      mermaid: '^11.16.0',
-      shiki: '^4.3.1',
+      '@vue/server-renderer': dependencies['@vue/server-renderer'],
+      mermaid: devDependencies.mermaid,
+      shiki: devDependencies.shiki,
     })
   })
 

@@ -1,6 +1,6 @@
 {
   "name": "@md-plugins/mono-repo",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "private": true,
   "description": "Markdown-it, Vite, and Quasar documentation tooling for Vue/Vite projects.",
   "keywords": [
@@ -38,20 +38,20 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@types/node": "^26.6.1",
-    "@vitest/coverage-istanbul": "^5.0.1",
-    "happy-dom": "^20.14.5",
-    "npm-check-updates": "^23.1.0",
-    "obuild": "^0.4.40",
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0",
+    "@types/node": "^26.6.6",
+    "@vitest/coverage-istanbul": "^5.1.0",
+    "happy-dom": "^21.0.4",
+    "npm-check-updates": "^23.1.1",
+    "obuild": "^0.4.45",
+    "oxfmt": "^0.76.0",
+    "oxlint": "^1.91.0",
     "typescript": "~6.0.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.0"
   },
   "engines": {
-    "node": ">=22.13",
+    "node": ">=22.22.0",
     "pnpm": ">=11.5.0"
   },
-  "packageManager": "pnpm@12.4.2",
+  "packageManager": "pnpm@12.16.1",
   "access": "private"
 }

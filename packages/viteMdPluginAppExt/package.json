@@ -1,6 +1,6 @@
 {
   "name": "@md-plugins/quasar-app-extension-vite-md-plugin",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "A Quasar app-ext for @md-plugins/viteMdPlugin",
   "keywords": [
     "app extension",
@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@md-plugins/vite-md-plugin": "workspace:*",
-    "@quasar/app-vite": "^3.8.4"
+    "@quasar/app-vite": "^3.10.3"
   },
   "peerDependencies": {
     "@quasar/app-vite": ">=3.0.0"

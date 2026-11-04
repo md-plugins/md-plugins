@@ -1,6 +1,6 @@
 {
   "name": "@md-plugins/md-plugin-table",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "A markdown-it plugin for handling tables with custom tag and styles.",
   "keywords": [
     "markdown-it",
@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@md-plugins/shared": "workspace:*",
-    "markdown-it": "^15.0.2"
+    "markdown-it": "^15.0.3"
   },
   "peerDependencies": {
     "markdown-it": "^15.0.0"
