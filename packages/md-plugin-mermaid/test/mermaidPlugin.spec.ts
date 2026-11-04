@@ -55,6 +55,43 @@ describe('mermaidPlugin', () => {
     )
   })
 
+  it.each([
+    ['mermaid title {.wide-diagram} trailing', 'wide-diagram'],
+    ['mermaid {.first .wide-diagram} {.ignored}', 'first wide-diagram'],
+    ['mermaid {{.ignored .wide-diagram}', 'wide-diagram'],
+  ])('reads the first attribute block in %s', (info, className) => {
+    const md = new MarkdownIt().use(mermaidPlugin)
+
+    const rendered = md.render(`\`\`\`${info}\ngraph TD\nA --> B\n\`\`\``)
+
+    expect(rendered).toContain(`<MarkdownMermaid class="${className}" :code=`)
+  })
+
+  it.each(['mermaid title', 'mermaid }', 'mermaid {.unfinished', 'mermaid {} {.ignored}'])(
+    'renders without classes for %s',
+    (info) => {
+      const md = new MarkdownIt().use(mermaidPlugin)
+
+      const rendered = md.render(`\`\`\`${info}\ngraph TD\nA --> B\n\`\`\``)
+
+      expect(rendered).toContain('<MarkdownMermaid :code=')
+    },
+  )
+
+  describe.each(['component', 'pre'] as const)('%s mode', (renderMode) => {
+    it.each(['mermaid', 'mmd'])('ignores many unmatched braces in a %s fence', (language) => {
+      const md = new MarkdownIt().use(mermaidPlugin, { renderMode })
+      const info = `${language} ${'{'.repeat(32_768)}`
+
+      const rendered = md.render(`\`\`\`${info}\ngraph TD\nA --> B\n\`\`\``)
+
+      expect(rendered).toContain('A --&gt; B')
+      expect(rendered).toContain(
+        renderMode === 'component' ? '<MarkdownMermaid :code=' : '<pre class="mermaid"><code>',
+      )
+    })
+  })
+
   it('delegates non-Mermaid fences to the existing renderer', () => {
     const md = new MarkdownIt()
 
