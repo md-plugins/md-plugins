@@ -12,6 +12,8 @@ The site demonstrates the Markdown-it plugins, Vite Markdown pipeline, examples 
 
 ## Development
 
+The docs tooling requires Node.js `^22.22.0 || >=24.11.0`. When working in the monorepo, follow the stricter Node.js requirement in the root README.
+
 From the repository root:
 
 ```bash

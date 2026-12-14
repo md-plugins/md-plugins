@@ -65,7 +65,7 @@ yarn add -D markdown-it
 npm i -D markdown-it
 ```
 
-Q-Press adds `mermaid`, `shiki`, `@md-plugins/search-ui`, `@md-plugins/vite-search-plugin`, `@md-plugins/vite-ssg-plugin`, and `@vue/server-renderer` to your project dev dependencies when invoked. The current install defaults use Mermaid 12, Shiki 4, and the Vue 3.5 server renderer. Mermaid 12 requires Node.js 22.12 or newer; also follow the Node.js requirement of your installed Quasar CLI Vite version. If you are wiring generated files manually, add them yourself:
+Q-Press adds `mermaid`, `shiki`, `@md-plugins/search-ui`, `@md-plugins/vite-search-plugin`, `@md-plugins/vite-ssg-plugin`, and `@vue/server-renderer` to your project dev dependencies when invoked. The current install defaults use Mermaid `^12.4.1`, Shiki `^4.6.1`, and the Vue server renderer `^3.5.47`. Mermaid 12 requires Node.js 22.12 or newer; also follow the Node.js requirement of your installed Quasar CLI Vite version. If you are wiring generated files manually, add them yourself:
 
 ```tabs
 <<| bash [icon=pnpm] pnpm |>>

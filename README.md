@@ -88,7 +88,7 @@ This monorepo provides:
 
 This repository targets release `2.2.1`. Stable releases publish to npm under the `latest` dist-tag.
 
-The `2.2.x` line supports direct Markdown-it and Vite plugin usage in Vue/Vite projects, including Markdown transforms, live example source loading, optional SSG route output, static search index generation, and a framework-agnostic search UI. The Quasar app extensions in this repo target Quasar Vite projects using `@quasar/app-vite` `>=3.0.0`. Repository development and CI use Node.js `>=22.22.0` and `pnpm@12.16.1`.
+The `2.2.x` line supports direct Markdown-it and Vite plugin usage in Vue/Vite projects, including Markdown transforms, live example source loading, optional SSG route output, static search index generation, and a framework-agnostic search UI. The Quasar app extensions in this repo target Quasar Vite projects using `@quasar/app-vite` `>=3.0.0`. Repository development requires Node.js `^22.22.2 || ^24.15.0 || >=26.0.0` and uses `pnpm@12.29.0`; CI runs on Node.js 24.
 
 The `2.2.x` line uses Markdown-it 15 and its public plugin types. Consumers upgrading from an older major must remove `@types/markdown-it` and replace any `markdown-it/lib/*` imports with Markdown-it's public exports.
 
@@ -157,7 +157,7 @@ cd md-plugins
 pnpm install
 ```
 
-This repository is currently developed with Node.js `>=22.22.0`, CI runs on Node.js 24, and local tooling uses `pnpm@12.16.1`.
+Repository development requires Node.js `^22.22.2 || ^24.15.0 || >=26.0.0` to satisfy the dependency update tooling. CI runs on Node.js 24, and local tooling uses `pnpm@12.29.0`.
 
 ## Development
 
